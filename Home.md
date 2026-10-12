@@ -1,9 +1,23 @@
 # Raspberry Pi Control Dashboard (RCD)
 
-RCD is the separate Linux/Pi port of Mac Control Dashboard. This public repository currently publishes MIT licensing, documentation and community setup only; application code is held for fixes, validation and explicit operator sign-off.
+This public repository currently contains MIT licensing, documentation and community setup only. Application code is held for fixes, verification and explicit operator sign-off. VM preview evidence does not certify physical Pi or live-provider behavior.
 
-Start with the [documentation index](https://github.com/gptkiosk/rbp-control-dashboard/blob/main/docs/README.md), [release-readiness gates](https://github.com/gptkiosk/rbp-control-dashboard/blob/main/docs/release/readiness.md), and [contributing guide](https://github.com/gptkiosk/rbp-control-dashboard/blob/main/CONTRIBUTING.md).
+MIT licensed, personal/commercial use and independent forks welcome. No ongoing upstream development, support, security fixes or PR review is promised.
 
-The temporary ARM64 Linux VM preview does not certify physical Pi hardware or live-provider execution. Forks are welcome under MIT with no ongoing maintenance or support promise.
+## Operator and contributor guide
 
-Use Issues and Discussions for community interaction; report vulnerabilities privately through the Security tab. Never post credentials, private logs or operator environment details.
+- [Getting started](https://github.com/gptkiosk/rbp-control-dashboard/wiki/Getting-started)
+- [Contributing](https://github.com/gptkiosk/rbp-control-dashboard/wiki/Contributing)
+- [Security](https://github.com/gptkiosk/rbp-control-dashboard/wiki/Security)
+- [Community](https://github.com/gptkiosk/rbp-control-dashboard/wiki/Community)
+- [Agent workflow](https://github.com/gptkiosk/rbp-control-dashboard/wiki/Agent-workflow)
+- [UI testing](https://github.com/gptkiosk/rbp-control-dashboard/wiki/UI-testing)
+- [Feature guides](https://github.com/gptkiosk/rbp-control-dashboard/wiki/Feature-guides)
+- [Configuration](https://github.com/gptkiosk/rbp-control-dashboard/wiki/Configuration)
+- [Runtime status](https://github.com/gptkiosk/rbp-control-dashboard/wiki/Runtime-status)
+- [Release readiness](https://github.com/gptkiosk/rbp-control-dashboard/wiki/Release-readiness)
+- [Tested environments](https://github.com/gptkiosk/rbp-control-dashboard/wiki/Tested-environments)
+
+[Versioned docs](https://github.com/gptkiosk/rbp-control-dashboard/tree/main/docs) are authoritative. Use [Issues](https://github.com/gptkiosk/rbp-control-dashboard/issues/new/choose) for reproducible bugs, [Discussions](https://github.com/gptkiosk/rbp-control-dashboard/discussions) for community questions/ideas, and [PRs](https://github.com/gptkiosk/rbp-control-dashboard/pulls) for proposed changes. [Security reports](https://github.com/gptkiosk/rbp-control-dashboard/security/advisories/new) stay private. Never post credentials or private logs.
+
+The other dashboard is a separate repository: [MCD](https://github.com/gptkiosk/mac-control-dashboard). Do not mix their source directories, runtime state, credentials or release status.
